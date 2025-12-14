@@ -1,0 +1,10 @@
+bradlc.vscode-tailwindcss
+dbaeumer.vscode-eslint
+github.github-vscode-theme
+golang.go
+ms-azuretools.vscode-containers
+prisma.prisma
+usernamehw.errorlens
+vscode-icons-team.vscode-icons
+vue.volar
+yoavbls.pretty-ts-errors
